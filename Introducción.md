@@ -1,4 +1,4 @@
-`# Introducción
+# Introducción
 
 En la era digital actual, la educación enfrenta el desafío de integrar de manera efectiva las Tecnologías de la Información y la Comunicación (TIC) en los entornos de aprendizaje. La necesidad de esta integración no solo responde a la evolución tecnológica, sino también a la demanda de formar ciudadanos capaces de desenvolverse en una sociedad cada vez más compleja e interconectada (Salinas, 2004). La [UNESCO (2005)](https://unesdoc.unesco.org/ark:/48223/pf0000145868) ha destacado que la alfabetización digital es tan crucial como la alfabetización tradicional en el siglo XXI.
 
@@ -15,4 +15,3 @@ El objetivo es proporcionar un análisis exhaustivo sobre cómo las TIC pueden s
 ---
 
 [Volver al Inicio](./Home)
-`
