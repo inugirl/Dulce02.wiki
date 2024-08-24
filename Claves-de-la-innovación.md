@@ -1,4 +1,4 @@
-`# Claves de la Innovación Contextualizada por las TIC
+# Claves de la Innovación Contextualizada por las TIC
 
 La innovación educativa no puede entenderse sin considerar el contexto en el que se implementa. Como indica Fullan (2007), cualquier cambio educativo debe ser abordado de manera holística, teniendo en cuenta los factores políticos, económicos, ideológicos, culturales y psicológicos que influyen en su éxito o fracaso. La simple inclusión de tecnología en las aulas no garantiza un cambio significativo; es necesario repensar las prácticas pedagógicas tradicionales.
 
@@ -15,4 +15,3 @@ Además, la innovación debe ser vista como un proceso dinámico, donde las TIC 
 ---
 
 [Volver al Inicio](./Home)
-`
